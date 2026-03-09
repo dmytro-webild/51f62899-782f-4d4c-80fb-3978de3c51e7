@@ -19,7 +19,7 @@ export default function LandingPage() {
       borderRadius="pill"
       contentWidth="medium"
       sizing="largeSizeMediumTitles"
-      background="none"
+      background="circleGradient"
       cardStyle="gradient-radial"
       primaryButtonStyle="shadow"
       secondaryButtonStyle="layered"
@@ -51,26 +51,34 @@ export default function LandingPage() {
             { text: "Learn More", href: "#features" },
           ]}
           buttonAnimation="slide-up"
-          background={{ variant: "none" }}
+          background={{ variant: "plain" }}
           leftCarouselItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-women-stretching_23-2149161364.jpg",              imageAlt: "Members training together"},
+              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-women-stretching_23-2149161364.jpg",              imageAlt: "Members training together"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/man-working-out-gym_23-2148197779.jpg",              imageAlt: "Weight training zone"},
+              imageSrc: "http://img.b2bpic.net/free-photo/man-working-out-gym_23-2148197779.jpg",              imageAlt: "Weight training zone"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/water-polo-players-pool-with-swimming-equipment_23-2150893944.jpg",              imageAlt: "Swimming pool"},
+              imageSrc: "http://img.b2bpic.net/free-photo/water-polo-players-pool-with-swimming-equipment_23-2150893944.jpg",              imageAlt: "Swimming pool"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-people-training-together-gym_23-2150289991.jpg",              imageAlt: "Cardio equipment"},
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-people-training-together-gym_23-2150289991.jpg",              imageAlt: "Cardio equipment"
+            },
           ]}
           rightCarouselItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg?_wi=1",              imageAlt: "Fadoua at reception"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg",              imageAlt: "Fadoua at reception"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg?_wi=1",              imageAlt: "Imane managing gym"},
+              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg",              imageAlt: "Imane managing gym"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-adult-females-gym-together_23-2148430247.jpg",              imageAlt: "Women's dedicated space"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-adult-females-gym-together_23-2148430247.jpg",              imageAlt: "Women's dedicated space"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/tired-woman-lockers-room_1098-14588.jpg",              imageAlt: "Clean changing rooms"},
+              imageSrc: "http://img.b2bpic.net/free-photo/tired-woman-lockers-room_1098-14588.jpg",              imageAlt: "Clean changing rooms"
+            },
           ]}
           carouselPosition="right"
         />
@@ -87,15 +95,18 @@ export default function LandingPage() {
             {
               icon: Users,
               title: "Real Human Welcome",              description:
-                "You're not just a membership number. Our team (yes, including the amazing Fadoua and Imane) makes sure you feel comfortable from day one."},
+                "You're not just a membership number. Our team (yes, including the amazing Fadoua and Imane) makes sure you feel comfortable from day one."
+            },
             {
               icon: Dumbbell,
               title: "Serious Equipment",              description:
-                "Cardio, strength, functional training, and everything in between. No waiting. No chaos. Just training that works."},
+                "Cardio, strength, functional training, and everything in between. No waiting. No chaos. Just training that works."
+            },
             {
               icon: Sparkles,
               title: "Clean & Motivating",              description:
-                "Members constantly mention our spotless facilities and energizing atmosphere. Because sweating is great. Training in a messy gym is not."},
+                "Members constantly mention our spotless facilities and energizing atmosphere. Because sweating is great. Training in a messy gym is not."
+            },
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -112,13 +123,17 @@ export default function LandingPage() {
           useInvertedBackground={true}
           testimonials={[
             {
-              id: "1",              name: "Amina Hassan",              imageSrc: "http://img.b2bpic.net/free-photo/happy-athletic-woman-preparing-workout-tying-shoelace-her-sneakers-gym_637285-428.jpg",              imageAlt: "professional woman fitness trainer portrait"},
+              id: "1",              name: "Amina Hassan",              imageSrc: "http://img.b2bpic.net/free-photo/happy-athletic-woman-preparing-workout-tying-shoelace-her-sneakers-gym_637285-428.jpg",              imageAlt: "professional woman fitness trainer portrait"
+            },
             {
-              id: "2",              name: "Mohamed Benaoui",              imageSrc: "http://img.b2bpic.net/free-photo/man-with-kettlebells_1098-14490.jpg",              imageAlt: "man fitness trainer professional portrait"},
+              id: "2",              name: "Mohamed Benaoui",              imageSrc: "http://img.b2bpic.net/free-photo/man-with-kettlebells_1098-14490.jpg",              imageAlt: "man fitness trainer professional portrait"
+            },
             {
-              id: "3",              name: "Fatima Al-Rashid",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-fit-girl-holding-towel-taking-rest-gym-near-punching-bag_1153-4009.jpg",              imageAlt: "woman fitness center member portrait"},
+              id: "3",              name: "Fatima Al-Rashid",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-fit-girl-holding-towel-taking-rest-gym-near-punching-bag_1153-4009.jpg",              imageAlt: "woman fitness center member portrait"
+            },
             {
-              id: "4",              name: "Youssef Mansour",              imageSrc: "http://img.b2bpic.net/free-photo/young-man-sitting-floor-fitness-club_23-2147949520.jpg",              imageAlt: "man gym fitness professional portrait"},
+              id: "4",              name: "Youssef Mansour",              imageSrc: "http://img.b2bpic.net/free-photo/young-man-sitting-floor-fitness-club_23-2147949520.jpg",              imageAlt: "man gym fitness professional portrait"
+            },
           ]}
         />
       </div>
@@ -133,19 +148,24 @@ export default function LandingPage() {
           features={[
             {
               icon: Dumbbell,
-              title: "Weight Training Zone",              description: "Modern machines and free weights for serious strength builders."},
+              title: "Weight Training Zone",              description: "Modern machines and free weights for serious strength builders."
+            },
             {
               icon: Activity,
-              title: "Cardio Area",              description: "Treadmills, bikes, and more for your endurance and heart health."},
+              title: "Cardio Area",              description: "Treadmills, bikes, and more for your endurance and heart health."
+            },
             {
               icon: Waves,
-              title: "Swimming Pool",              description: "Clean and well-maintained for recovery, cardio, and relaxation."},
+              title: "Swimming Pool",              description: "Clean and well-maintained for recovery, cardio, and relaxation."
+            },
             {
               icon: Users,
-              title: "Women's Space",              description: "Comfortable dedicated training area designed for women's needs."},
+              title: "Women's Space",              description: "Comfortable dedicated training area designed for women's needs."
+            },
             {
               icon: Droplet,
-              title: "Clean Changing Rooms",              description: "Hygienic facilities because cleanliness and comfort matter."},
+              title: "Clean Changing Rooms",              description: "Hygienic facilities because cleanliness and comfort matter."
+            },
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -167,14 +187,14 @@ export default function LandingPage() {
           members={[
             {
               id: "1",              name: "Imane",              role: "Club Manager",              description:
-                "Professional, friendly, and always ready to help members reach their fitness goals. Her expertise ensures every visitor feels supported.",              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg?_wi=2",              imageAlt: "professional woman fitness manager portrait",              socialLinks: [
+                "Professional, friendly, and always ready to help members reach their fitness goals. Her expertise ensures every visitor feels supported.",              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg",              imageAlt: "professional woman fitness manager portrait",              socialLinks: [
                 { icon: Phone, url: "tel:+212" },
                 { icon: Mail, url: "mailto:info@anytimefitnessale.com" },
               ],
             },
             {
               id: "2",              name: "Fadoua",              role: "Reception",              description:
-                "Probably the first smile you'll see when you arrive. Her warmth and professionalism set the tone for an amazing gym experience.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg?_wi=2",              imageAlt: "friendly woman receptionist professional portrait",              socialLinks: [
+                "Probably the first smile you'll see when you arrive. Her warmth and professionalism set the tone for an amazing gym experience.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg",              imageAlt: "friendly woman receptionist professional portrait",              socialLinks: [
                 { icon: Phone, url: "tel:+212" },
                 { icon: Mail, url: "mailto:info@anytimefitnessale.com" },
               ],
@@ -205,19 +225,22 @@ export default function LandingPage() {
               id: "starter",              tag: "Starter Plan",              tagIcon: Target,
               price: "Contact",              period: "us",              description: "Perfect for beginners exploring fitness without long-term commitment.",              button: { text: "Get Started", href: "#contact" },
               featuresTitle: "What's Included:",              features: [
-                "Full gym access",                "Modern equipment",                "Locker room access",                "Flexible scheduling"],
+                "Full gym access",                "Modern equipment",                "Locker room access",                "Flexible scheduling"
+              ],
             },
             {
               id: "standard",              tag: "Standard Plan",              tagIcon: Star,
               price: "Contact",              period: "us",              description: "Our most popular choice for committed members seeking full access.",              button: { text: "Join Now", href: "#contact" },
               featuresTitle: "What's Included:",              features: [
-                "Full gym access",                "Swimming pool",                "All training zones",                "Priority support",                "Member community"],
+                "Full gym access",                "Swimming pool",                "All training zones",                "Priority support",                "Member community"
+              ],
             },
             {
               id: "premium",              tag: "Premium Plan",              tagIcon: Crown,
               price: "Contact",              period: "us",              description: "Complete package with personalized support for maximum results.",              button: { text: "Get Premium", href: "#contact" },
               featuresTitle: "What's Included:",              features: [
-                "Full gym access",                "Swimming pool",                "Personal training sessions",                "Nutrition consultation",                "Priority support",                "Member community"],
+                "Full gym access",                "Swimming pool",                "Personal training sessions",                "Nutrition consultation",                "Priority support",                "Member community"
+              ],
             },
           ]}
         />
@@ -231,7 +254,7 @@ export default function LandingPage() {
             { text: "Book Your Free Gym Tour", href: "https://wa.me/212" },
             { text: "Call Now", href: "tel:+212" },
           ]}
-          background={{ variant: "none" }}
+          background={{ variant: "plain" }}
           useInvertedBackground={true}
         />
       </div>
