@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { ServiceWrapper } from "@/components/ServiceWrapper/ServiceWrapper";
-import { Tag } from "@/components/Tag/Tag";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Anytime Fitness Salé",  description: "Join Salé's most welcoming gym with modern equipment, a motivating atmosphere, and a team that remembers your name."};
+  title: "Anytime Fitness Salé",  description: "Join Salé's most welcoming gym with modern equipment, a motivating atmosphere, and a team that remembers your name."
+};
 
 export default function RootLayout({
   children,
@@ -17,10 +16,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${inter.className} antialiased`}>
-        <ServiceWrapper>
-          <Tag />
-          {children}
-        </ServiceWrapper>
+        {children}
         <script
           id="__script"
           type="module"
