@@ -7,9 +7,9 @@ import FeatureBorderGlow from "@/components/sections/feature/featureBorderGlow/F
 import TestimonialCardTwelve from "@/components/sections/testimonial/TestimonialCardTwelve";
 import TeamCardTwo from "@/components/sections/team/TeamCardTwo";
 import PricingCardFive from "@/components/sections/pricing/PricingCardFive";
-import ContactText from "@/components/sections/contact/ContactText";
+import ContactFaq from "@/components/sections/contact/ContactFaq";
 import FooterBaseReveal from "@/components/sections/footer/FooterBaseReveal";
-import { Sparkles, Heart, Dumbbell, Star, Zap, Users, Activity, Waves, Droplet, Target, Crown, Phone, Mail } from "lucide-react";
+import { Sparkles, Heart, Dumbbell, Star, Zap, Users, Activity, Waves, Droplet, Target, Crown, Phone, Mail, Calendar, MessageCircle } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -247,15 +247,27 @@ export default function LandingPage() {
       </div>
 
       <div id="contact" data-section="contact">
-        <ContactText
-          text="Stop Thinking About Fitness. Start Living It. Join the community that makes training actually enjoyable."
-          animationType="entrance-slide"
-          buttons={[
-            { text: "Book Your Free Gym Tour", href: "https://wa.me/212" },
-            { text: "Call Now", href: "tel:+212" },
+        <ContactFaq
+          faqs={[
+            {
+              id: "1",              title: "What's your gym membership experience like?",              content: "We offer a personalized welcome experience for every new member. Our team takes time to understand your fitness goals and show you around our state-of-the-art facilities. You'll feel like part of a community from day one."
+            },
+            {
+              id: "2",              title: "Do you offer a free trial or tour?",              content: "Absolutely! We encourage all prospective members to book a free gym tour. This is your chance to see our facilities, meet our team, and ask any questions. No pressure, just genuine interest in helping you succeed."
+            },
+            {
+              id: "3",              title: "What training programs do you offer?",              content: "We offer group fitness classes, personal training sessions, and nutrition consultations. Whether you're a beginner or an advanced athlete, our team can tailor a program to match your goals and fitness level."
+            },
+            {
+              id: "4",              title: "Are there flexible membership options?",              content: "Yes, we offer flexible membership plans to suit different needs and budgets. From starter plans to premium memberships with personal training included, we have options for everyone."
+            },
           ]}
-          background={{ variant: "plain" }}
+          ctaTitle="Ready to Start Your Fitness Journey?"
+          ctaDescription="Book a free gym tour and meet our welcoming team. Let's create a plan that works for you."
+          ctaButton={{ text: "Book Your Free Visit", href: "https://wa.me/212" }}
+          ctaIcon={Calendar}
           useInvertedBackground={true}
+          animationType="slide-up"
         />
       </div>
 
