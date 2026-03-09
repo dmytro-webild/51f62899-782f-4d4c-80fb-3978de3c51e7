@@ -64,9 +64,9 @@ export default function LandingPage() {
           ]}
           rightCarouselItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg",              imageAlt: "Fadoua at reception"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg?_wi=1",              imageAlt: "Fadoua at reception"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg",              imageAlt: "Imane managing gym"},
+              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg?_wi=1",              imageAlt: "Imane managing gym"},
             {
               imageSrc: "http://img.b2bpic.net/free-photo/portrait-adult-females-gym-together_23-2148430247.jpg",              imageAlt: "Women's dedicated space"},
             {
@@ -167,14 +167,14 @@ export default function LandingPage() {
           members={[
             {
               id: "1",              name: "Imane",              role: "Club Manager",              description:
-                "Professional, friendly, and always ready to help members reach their fitness goals. Her expertise ensures every visitor feels supported.",              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg",              imageAlt: "professional woman fitness manager portrait",              socialLinks: [
+                "Professional, friendly, and always ready to help members reach their fitness goals. Her expertise ensures every visitor feels supported.",              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-girl-black-sportswear-red-headband-looking-confident-smiling-with-arms-crossed-standing-orange-wall_141793-55561.jpg?_wi=2",              imageAlt: "professional woman fitness manager portrait",              socialLinks: [
                 { icon: Phone, url: "tel:+212" },
                 { icon: Mail, url: "mailto:info@anytimefitnessale.com" },
               ],
             },
             {
               id: "2",              name: "Fadoua",              role: "Reception",              description:
-                "Probably the first smile you'll see when you arrive. Her warmth and professionalism set the tone for an amazing gym experience.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg",              imageAlt: "friendly woman receptionist professional portrait",              socialLinks: [
+                "Probably the first smile you'll see when you arrive. Her warmth and professionalism set the tone for an amazing gym experience.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-candid-businesswoman_329181-1080.jpg?_wi=2",              imageAlt: "friendly woman receptionist professional portrait",              socialLinks: [
                 { icon: Phone, url: "tel:+212" },
                 { icon: Mail, url: "mailto:info@anytimefitnessale.com" },
               ],
